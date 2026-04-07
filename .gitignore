@@ -1,0 +1,15 @@
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.class
+out/
+target/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
